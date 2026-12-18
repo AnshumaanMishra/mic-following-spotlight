@@ -6,6 +6,9 @@ class PID:
     def __init__(self, kp: float, ki: float, kd: float, rate: float):
         self.kp, self.ki, self.kd = kp, ki, kd
         self.dt = 1 / rate
+        self.reset()
+
+    def reset(self) -> None:
         self.integral = 0
         self.prev_error = 0
 
