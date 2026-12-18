@@ -20,6 +20,8 @@ yolo-Weights/         YOLOv8n weights
 | Servo | 11          | 50 Hz PWM signal  |
 
 ## Setup
+With [devenv](https://devenv.sh): `devenv shell` (or `direnv allow`) creates the venv and installs requirements; then use `track` and `servo-test`. Without Nix:
+
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt

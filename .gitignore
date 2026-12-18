@@ -8,3 +8,7 @@ lib64/
 share/
 pyvenv.cfg
 .ipynb_checkpoints/
+.devenv/
+.devenv.flake.nix
+devenv.local.nix
+.direnv/
